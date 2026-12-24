@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Lingerie Customizer Gemini Edition logo">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#17203d"/>
+      <stop offset="0.52" stop-color="#243a73"/>
+      <stop offset="1" stop-color="#4b3b8c"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#93c5fd"/>
+      <stop offset="0.5" stop-color="#c4b5fd"/>
+      <stop offset="1" stop-color="#f5d0fe"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <g fill="none" stroke="url(#accent)" stroke-width="6" stroke-linecap="round">
+    <path d="M256 76 436 256 256 436 76 256Z"/>
+    <path d="M256 110 402 256 256 402 110 256Z" stroke-width="2" opacity=".5"/>
+  </g>
+  <circle cx="256" cy="256" r="124" fill="#1b2852" stroke="#bfd7ff" stroke-width="3"/>
+  <path d="M256 126 Q261 154 284 159 Q261 164 256 192 Q251 164 228 159 Q251 154 256 126Z" fill="url(#accent)"/>
+  <path d="M256 320 Q261 348 284 353 Q261 358 256 386 Q251 358 228 353 Q251 348 256 320Z" fill="url(#accent)" opacity=".85"/>
+  <text x="256" y="286" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="112" letter-spacing="-6" fill="#f8fbff">LC</text>
+</svg>
